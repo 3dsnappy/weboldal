@@ -150,3 +150,6 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   header.top nav a { font-size: .95rem; }
   .hero { padding: 48px 0 40px; }
 }
+
+/* Wide legal tables scroll inside themselves on narrow screens instead of widening the page */
+@media (max-width: 760px) { .doc table { display: block; overflow-x: auto; max-width: 100%; } }
