@@ -153,3 +153,93 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
 /* Wide legal tables scroll inside themselves on narrow screens instead of widening the page */
 @media (max-width: 760px) { .doc table { display: block; overflow-x: auto; max-width: 100%; } }
+
+/* ===== 1st release additions: offer carousel, image tiles, series, product and display pages ===== */
+
+/* Image tile: always white, in both colour modes (some photos have a white background baked in) */
+.tile { background: #fff; border: 1px solid var(--line); border-radius: 16px; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.tile img { display: block; width: 100%; height: 100%; object-fit: contain; padding: 6%; }
+.tile.hianyzik { background: var(--notice); border: 2px dashed var(--narancs); color: var(--text); font-size: .85rem; font-weight: 600; text-align: center; padding: 12px; }
+.elonezet { padding: 8px 24px; text-align: center; font-weight: 600; border-bottom: 2px solid var(--narancs); }
+
+/* Offer carousel. Without JavaScript the slides simply stack; with it they become a swipeable strip */
+.ajanlat { padding: 40px 0 32px; }
+.slide { padding: 8px 4px 16px; }
+.slide + .slide { border-top: 1px solid var(--line); margin-top: 24px; padding-top: 32px; }
+.slide-in { display: grid; gap: 32px; align-items: center; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 860px) { .slide-in { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.slide .lead { font-size: 1.25rem; color: var(--muted); max-width: 640px; }
+.h1-meret { font-size: clamp(2rem, 5vw, 3.2rem); }
+.mosaic { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; gap: 14px; }
+.mosaic .tile:first-child { grid-row: 1 / span 2; aspect-ratio: auto; }
+.mosaic.egy { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; }
+.mosaic.egy .tile:first-child { grid-row: auto; aspect-ratio: 1 / 1; }
+
+.car-ctl { display: none; }
+.js .car-ctl { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 8px; }
+.js .car-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; }
+.js .car-track::-webkit-scrollbar { display: none; }
+.js .slide { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; }
+.js .slide + .slide { border-top: 0; margin-top: 0; padding-top: 8px; }
+.car-track:focus-visible { outline: 3px solid var(--turkiz); outline-offset: 3px; border-radius: 8px; }
+.car-gomb { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 50%; border: 1.5px solid var(--line); background: var(--card); color: var(--text); cursor: pointer; }
+.car-gomb:hover { border-color: var(--turkiz); }
+.car-gomb[aria-disabled="true"] { opacity: .4; cursor: default; }
+.car-gomb[aria-disabled="true"]:hover { border-color: var(--line); }
+.car-dots { display: inline-flex; gap: 2px; }
+.car-dot { width: 44px; height: 44px; border: 0; background: none; padding: 0; cursor: pointer; position: relative; }
+.car-dot::before { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: var(--line); border: 2px solid var(--muted); }
+.car-dot[aria-current="true"]::before { background: var(--turkiz); border-color: var(--turkiz); }
+.car-dot:focus-visible { outline: 3px solid var(--turkiz); outline-offset: -4px; border-radius: 50%; }
+.car-status { font-size: .95rem; color: var(--muted); min-width: 3.2em; text-align: center; }
+@media (prefers-reduced-motion: reduce) { .js .car-track { scroll-behavior: auto; } }
+
+/* Series cards on the home page */
+.serie-grid { list-style: none; padding: 0; margin: 24px 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 20px; }
+a.serie { display: block; text-decoration: none; color: var(--text); }
+a.serie:hover .serie-nev { text-decoration: underline; text-decoration-color: var(--turkiz); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.serie-nev { display: block; margin-top: 8px; font-family: "Poppins", system-ui, sans-serif; font-weight: 700; }
+a.serie.nincs-kep { background: var(--card); border: 1px solid var(--line); border-top: 6px solid var(--turkiz); border-radius: 16px; padding: 24px; }
+a.serie.nincs-kep .serie-nev { margin-top: 0; }
+
+/* Product tiles and display pages */
+.figs { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 18px; }
+.figs.harom { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.figs figure { margin: 0; }
+.figs figcaption { margin-top: 8px; font-weight: 600; font-size: 1rem; }
+.kinalo-lista { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.kinalo-lista figcaption strong { font-family: "Poppins", system-ui, sans-serif; }
+.kinalo-nagy { display: grid; gap: 28px; align-items: center; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 860px) { .kinalo-nagy { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } }
+.kinalo-nagy h2 { margin-bottom: .3em; }
+section.band h3, section.plain h3 { margin-top: 1.4em; }
+
+/* Header with four links plus the toggle: let it wrap on narrow screens instead of widening the page */
+header.top nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--turkiz); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+@media (max-width: 600px) {
+  header.top .wrap { flex-wrap: wrap; row-gap: 8px; }
+  header.top nav { flex-wrap: wrap; gap: 6px 14px; }
+  header.top nav a { font-size: .9rem; }
+  /* V03 minimum digital logo width is 120 px: 44 px height of the 800x283 lockup is 124 px (40 px gave 113 px) */
+  header.top img { height: 44px; }
+}
+
+/* A series without a production photo yet: a plain text card, same footprint as the photo cards */
+a.serie.nincs-kep { aspect-ratio: 1 / 1; display: flex; align-items: center; }
+@media (max-width: 600px) { .serie-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+
+/* ===== Life-scene images (AI-generated): small translucent "AI" mark and the official logo, both drawn in CSS so the raw image stays untouched (Csabi: Telegram 266, 268, 272, 283) ===== */
+.eletkep { position: relative; margin: 0; border-radius: 16px; overflow: hidden; background: var(--band); line-height: 0; container-type: inline-size; }
+.eletkep img { display: block; width: 100%; height: auto; }
+.eletkep-16x9 { aspect-ratio: 16 / 9; }
+.eletkep-3x2 { aspect-ratio: 3 / 2; }
+.ai-jel { --d: clamp(28px, 4.3cqw, 44px); position: absolute; left: 14px; bottom: 14px; display: flex; align-items: center; justify-content: center;
+  width: var(--d); height: var(--d); border-radius: 50%; box-sizing: border-box;
+  background: rgba(22, 50, 74, .45); border: 1.5px solid rgba(255, 255, 255, .75); color: #fff; text-shadow: 0 0 3px rgba(0, 0, 0, .45);
+  font: 700 calc(var(--d) * .38)/1 "Poppins", sans-serif; letter-spacing: .02em; user-select: none; }
+.logo-jel { position: absolute; left: 14px; top: 14px; display: block; line-height: 0; }
+.logo-jel img { display: block; width: clamp(120px, 14cqw, 170px); height: auto; filter: drop-shadow(0 0 3px rgba(255, 255, 255, .9)) drop-shadow(0 0 8px rgba(255, 255, 255, .6)); }
+section.eletkep-sav { padding: 8px 0 40px; }
+.kiknek-sor { display: grid; gap: 28px; align-items: center; grid-template-columns: minmax(0, 1fr); margin-bottom: 8px; }
+@media (min-width: 860px) { .kiknek-sor { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; } }
+@media (max-width: 600px) { .ai-jel { left: 10px; bottom: 10px; } .logo-jel { left: 10px; top: 10px; } }
