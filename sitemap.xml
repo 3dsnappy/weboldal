@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://3dsnappy.hu/</loc>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://3dsnappy.hu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dsnappy.hu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dsnappy.hu/"/>
+  </url>
+  <url>
+    <loc>https://3dsnappy.hu/adatvedelem.html</loc>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://3dsnappy.hu/adatvedelem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dsnappy.hu/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dsnappy.hu/adatvedelem.html"/>
+  </url>
+  <url>
+    <loc>https://3dsnappy.hu/en/</loc>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://3dsnappy.hu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dsnappy.hu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dsnappy.hu/"/>
+  </url>
+  <url>
+    <loc>https://3dsnappy.hu/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://3dsnappy.hu/adatvedelem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dsnappy.hu/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dsnappy.hu/adatvedelem.html"/>
+  </url>
+</urlset>
