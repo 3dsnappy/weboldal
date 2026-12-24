@@ -238,7 +238,7 @@ a.serie.nincs-kep { aspect-ratio: 1 / 1; display: flex; align-items: center; }
   background: rgba(22, 50, 74, .45); border: 1.5px solid rgba(255, 255, 255, .75); color: #fff; text-shadow: 0 0 3px rgba(0, 0, 0, .45);
   font: 700 calc(var(--d) * .38)/1 "Poppins", sans-serif; letter-spacing: .02em; user-select: none; }
 .logo-jel { position: absolute; left: 14px; top: 14px; display: block; line-height: 0; }
-.logo-jel img { display: block; width: clamp(120px, 14cqw, 170px); height: auto; filter: drop-shadow(0 0 3px rgba(255, 255, 255, .9)) drop-shadow(0 0 8px rgba(255, 255, 255, .6)); }
+.logo-jel img { display: block; width: clamp(64px, 14cqw, 170px); height: auto; filter: drop-shadow(0 0 3px rgba(255, 255, 255, .9)) drop-shadow(0 0 8px rgba(255, 255, 255, .6)); }
 section.eletkep-sav { padding: 8px 0 40px; }
 .kiknek-sor { display: grid; gap: 28px; align-items: center; grid-template-columns: minmax(0, 1fr); margin-bottom: 8px; }
 @media (min-width: 860px) { .kiknek-sor { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; } }
