@@ -28,27 +28,38 @@
 </header>
 
 <main>
-<section class="plain">
+<section class="plain nt-bevezeto">
   <div class="wrap nt-hero">
     <div>
       <span class="bar"></span>
       <h1>Egyedi névtábla</h1>
       <p class="lead">A kulcstartón a helyszín vagy a cég neve.</p>
-      <p>A látogató a figura mellé emléket is hazavisz arról a helyről, ahol vette: a kulcskarikán a hely neve áll. A tábla külön elem a karikán, bármikor levehető.</p>
-      <p>Vendégeit, ügyfeleit vagy rendezvényének résztvevőit is megajándékozhatja vele: a kulcstartón az Ön cégének neve áll. A névtáblás darabot sehol máshol nem lehet megvenni. Céges ajándékhoz és rendezvényre nagyobb tételben külön árlistánk van.</p>
-      <a class="btn" href="index.html#kapcsolat">Kérje B2B katalógusunkat</a>
-      <p><a href="#osszeallit">Állítsa össze a tábla szövegét és színeit</a></p>
+      <p>Kis tábla a kulcskarikán, rajta az Ön szövege vagy logója. A figura mellett külön elem, bármikor levehető.</p>
+      <ul>
+        <li>Boltnak, állatkertnek, parknak: emlék a helyről, ahol vették.</li>
+        <li>Cégnek, rendezvényre: ajándék az Ön cégének nevével.</li>
+        <li>A névtáblás darabot sehol máshol nem lehet megvenni.</li>
+      </ul>
+      <a class="btn" href="#osszeallit">Összeállítom a táblámat</a>
     </div>
     <figure class="nt-foto">
       <div class="tile"><img src="img/nevtabla/sundisznos-960.webp" width="960" height="960" alt="Példa: sündisznó kulcstartó barna névtáblával, rajta krémfehér, kétsoros felirat: A Te Vállalkozásod."></div>
       <figcaption class="note">Példa</figcaption>
     </figure>
   </div>
+  <div class="wrap">
+    <ol class="lepesek">
+      <li>Állítsa össze a táblát.</li>
+      <li>Kérjen ajánlatot.</li>
+      <li>Fotós mintát küldünk, és csak az Ön írásos jóváhagyása után gyártunk.</li>
+    </ol>
+    <p class="note">100 darabtól, azonos felirattal.</p>
+  </div>
 </section>
 
 <section class="band" id="osszeallit">
   <div class="wrap">
-    <h2>Állítsa össze a tábla szövegét és színeit</h2>
+    <h2>1. Állítsa össze a tábláját</h2>
     <div class="nt-grid">
       <div>
         <fieldset class="valaszto"><legend class="sr-only">Változat</legend>
@@ -62,10 +73,20 @@
           <div class="mezo"><label for="s2">2. sor</label><input id="s2" name="sor2" form="urlap-nt" type="text" maxlength="14" value="Vállalkozásod" autocomplete="off" aria-describedby="c2"><span class="szam" id="c2">13 / 14</span></div>
         </div>
         <div class="logo-mezok" id="logo" hidden>
-          <p>Saját logós táblára mindig egyedi ajánlatot adunk: megnézzük, megvalósítható-e a logó, és ha igen, milyen korlátokkal. Ajánlatot kérjük a logóval együtt: <a href="mailto:info@3dsnappy.hu">info@3dsnappy.hu</a>. A logót lehetőleg vektoros formátumban kérjük, vagy nagy felbontású PNG-ként.</p>
+          <p>Saját logóra egyedi ajánlatot adunk: megnézzük, megvalósítható-e, és milyen korlátokkal. A logót küldje az <a href="mailto:info@3dsnappy.hu">info@3dsnappy.hu</a> címre, lehetőleg vektoros formátumban vagy nagy felbontású PNG-ként.</p>
         </div>
 
-        <fieldset class="szinek" id="tszin"><legend>A tábla színe</legend>
+        <fieldset class="parok" id="parok" hidden><legend>Válasszon színpárt</legend>
+            <label><input type="radio" name="par" data-t="#4D3324" data-f="#FFFFFF"><span class="mini" style="background:#4D3324;color:#FFFFFF" aria-hidden="true">Aa</span><span>Csokoládé és fehér</span></label>
+            <label><input type="radio" name="par" data-t="#FFFFFF" data-f="#042F56"><span class="mini" style="background:#FFFFFF;color:#042F56" aria-hidden="true">Aa</span><span>Fehér és sötétkék</span></label>
+            <label><input type="radio" name="par" data-t="#042F56" data-f="#FFFFFF"><span class="mini" style="background:#042F56;color:#FFFFFF" aria-hidden="true">Aa</span><span>Sötétkék és fehér</span></label>
+            <label><input type="radio" name="par" data-t="#000000" data-f="#FFFFFF"><span class="mini" style="background:#000000;color:#FFFFFF" aria-hidden="true">Aa</span><span>Fekete és fehér</span></label>
+            <label><input type="radio" name="par" data-t="#68724D" data-f="#FFFFFF"><span class="mini" style="background:#68724D;color:#FFFFFF" aria-hidden="true">Aa</span><span>Sötétzöld és fehér</span></label>
+            <label><input type="radio" name="par" data-t="#F7D959" data-f="#000000"><span class="mini" style="background:#F7D959;color:#000000" aria-hidden="true">Aa</span><span>Sárga és fekete</span></label>
+        </fieldset>
+        <details class="tobbszin">
+          <summary>Más színt szeretnék</summary>
+          <fieldset class="szinek" id="tszin"><legend>A tábla színe</legend>
           <label><input type="radio" name="tabla_szin" value="#FFFFFF" data-nev="Ivory White" form="urlap-nt"><span class="minta" style="background:#FFFFFF"></span><span>Ivory White</span></label>
           <label><input type="radio" name="tabla_szin" value="#CBC6B8" data-nev="Bone White" form="urlap-nt"><span class="minta" style="background:#CBC6B8"></span><span>Bone White</span></label>
           <label><input type="radio" name="tabla_szin" value="#E8DBB7" data-nev="Desert Tan" form="urlap-nt"><span class="minta" style="background:#E8DBB7"></span><span>Desert Tan</span></label>
@@ -92,7 +113,7 @@
           <label><input type="radio" name="tabla_szin" value="#757575" data-nev="Nardo Gray" form="urlap-nt"><span class="minta" style="background:#757575"></span><span>Nardo Gray</span></label>
           <label><input type="radio" name="tabla_szin" value="#000000" data-nev="Charcoal" form="urlap-nt"><span class="minta" style="background:#000000"></span><span>Charcoal</span></label>
         </fieldset>
-        <fieldset class="szinek" id="fszin"><legend>A felirat színe</legend>
+          <fieldset class="szinek" id="fszin"><legend>A felirat színe</legend>
           <label><input type="radio" name="felirat_szin" value="#FFFFFF" data-nev="Ivory White" form="urlap-nt" checked><span class="minta" style="background:#FFFFFF"></span><span>Ivory White</span></label>
           <label><input type="radio" name="felirat_szin" value="#CBC6B8" data-nev="Bone White" form="urlap-nt"><span class="minta" style="background:#CBC6B8"></span><span>Bone White</span></label>
           <label><input type="radio" name="felirat_szin" value="#E8DBB7" data-nev="Desert Tan" form="urlap-nt"><span class="minta" style="background:#E8DBB7"></span><span>Desert Tan</span></label>
@@ -119,48 +140,21 @@
           <label><input type="radio" name="felirat_szin" value="#757575" data-nev="Nardo Gray" form="urlap-nt"><span class="minta" style="background:#757575"></span><span>Nardo Gray</span></label>
           <label><input type="radio" name="felirat_szin" value="#000000" data-nev="Charcoal" form="urlap-nt"><span class="minta" style="background:#000000"></span><span>Charcoal</span></label>
         </fieldset>
+        </details>
         <p class="figyelmeztet" id="kontraszt" role="status" aria-live="polite"></p>
-        <p class="note">A színek képernyős illusztrációk, a valódi szín eltérhet. Gyártás előtt fotós mintát küldünk, és csak az írásos jóváhagyás után gyártunk.</p>
+        <p class="note">A képernyőn látható szín eltérhet a valóditól. A tábla mérete a felirat szövegétől függ. Az előnézeten látszó méret tájékoztató.</p>
       </div>
 
       <div>
         <div class="elonezet" role="group" aria-label="Élő előnézet">
           <p class="cimke" id="pelda" style="margin:0">Példa</p>
           <div class="tabla" id="tabla" style="background-color:#4D3324;color:#FFFFFF"><div class="logo-hely" id="logohely" hidden>LOGÓ HELYE</div><span id="p1">A Te</span><span id="p2">Vállalkozásod</span></div>
-          <small>A tábla mérete a felirat szövegétől függ. Az előnézeten látszó méret tájékoztató.</small>
         </div>
       </div>
     </div>
-  </div>
-</section>
 
-<section class="plain">
-  <div class="wrap">
-    <h2>Miért érdemes</h2>
-    <div class="grid">
-      <div class="card"><h3>Csak Önnél kapható</h3><p>A névtáblás darabot sehol máshol nem lehet megvenni.</p></div>
-      <div class="card z"><h3>Emlék a helyről</h3><p>A figura mellé emlék is jár arról a helyről, ahol vették.</p></div>
-      <div class="card n"><h3>A név tovább utazik</h3><p>A kulcstartó a hátizsákon vagy a kulcscsomón viszi tovább a hely nevét.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap">
-    <h2>Két változat</h2>
-    <div class="grid">
-      <div class="card"><h3>Alap</h3><p>Két sor szöveg, soronként legfeljebb 14 karakter. A tábla és a felirat színe külön választható, a tábla legfeljebb három színből áll. Kipróbálhatja az előnézetben.</p></div>
-      <div class="card z"><h3>Saját logóval</h3><p>Mindig egyedi ajánlat alapján készül: megnézzük, megvalósítható-e, és milyen korlátokkal. Küldje el a logót e-mailben: <a href="mailto:info@3dsnappy.hu">info@3dsnappy.hu</a>, lehetőleg vektoros formátumban, vagy nagy felbontású PNG-ként.</p></div>
-    </div>
-    <p style="margin-top:24px">Gyártás előtt fotós mintát küldünk, és csak az Ön írásos jóváhagyása után gyártunk.</p>
-    <p>Névtáblás kulcstartót 100 darabtól vállalunk, azonos felirattal. Az árat és a feltételeket B2B katalógusunk tartalmazza.</p>
-  </div>
-</section>
-
-<section class="plain" id="ajanlat">
-  <div class="wrap">
-    <h2 id="ajanlat-cim">Ajánlatot kérek</h2>
-    <div class="contact">
+    <div id="ajanlat" class="nt-ajanlat">
+      <h2 id="ajanlat-cim">2. Kérjen ajánlatot</h2>
       <form class="card urlap" id="urlap-nt" action="https://script.google.com/macros/s/AKfycbytOrZPhBK31rKaOI3mgWuKgAhxM6rwbgxCqx-vtRRzdpM5Z-3PJanS-b74uaOw1sM8RQ/exec" method="POST" aria-labelledby="ajanlat-cim" novalidate
         data-msg-fix="Kérjük, javítsa a jelölt mezőket."
         data-msg-sending="Küldés folyamatban..."
@@ -179,7 +173,7 @@
         data-msg-qtymin="Kérjük, legalább 100 darabot adjon meg."
         data-sample1="A Te" data-sample2="Vállalkozásod">
         <input type="hidden" name="tajekoztato" value="2026-12-28.1">
-        <p>Írja meg a tábla szövegét, vagy küldje el a logót, és ajánlatot küldünk. Az összeállított tábla adatai automatikusan bekerülnek az üzenetbe. A *-gal jelölt mezők kötelezők.</p>
+        <p>Az összeállított tábla adatai automatikusan bekerülnek az ajánlatkérésbe. A *-gal jelölt mezők kötelezők.</p>
         <input type="hidden" name="urlap" value="nevtabla">
         <input type="hidden" name="uzenet" id="uzenet" value="">
         <div class="mezo">
@@ -201,10 +195,9 @@
           <input id="db" name="darab" type="number" inputmode="numeric" min="100" max="999999" step="1" required aria-describedby="db-hiba">
           <span class="hiba" id="db-hiba">Kérjük, legalább 100 darabot adjon meg.</span>
         </div>
-        <div class="mezo">
-          <label for="osszegzes">Az Ön táblája</label>
-          <textarea id="osszegzes" rows="5" readonly></textarea>
-        </div>
+        <details class="osszegzo"><summary>Az Ön táblája (összegzés)</summary>
+          <textarea id="osszegzes" rows="6" readonly aria-label="Az Ön táblája"></textarea>
+        </details>
         <div class="mezo rejtett" aria-hidden="true">
           <label for="weboldal">Weboldal</label>
           <input id="weboldal" name="weboldal" type="text" tabindex="-1" autocomplete="off">
@@ -217,9 +210,10 @@
         <button class="btn" type="submit">Ajánlatot kérek</button>
         <p class="allapot" role="status" aria-live="polite"></p>
       </form>
-      <div class="card"><h3>E-mail</h3><p>Ha inkább levélben írna: <a href="mailto:info@3dsnappy.hu">info@3dsnappy.hu</a></p></div>
+      <p>Az árakat és a feltételeket B2B katalógusunk tartalmazza. <a href="index.html#kapcsolat">Kérje B2B katalógusunkat</a></p>
+      <p>Ha inkább levélben írna: <a href="mailto:info@3dsnappy.hu">info@3dsnappy.hu</a></p>
+      <p class="note" style="margin-top:20px">Figyelmeztetés: Csak három évnél idősebb gyermekek számára alkalmas. Apró, mozgó alkatrészeket tartalmaz.</p>
     </div>
-    <p class="note" style="margin-top:20px">Figyelmeztetés: Csak három évnél idősebb gyermekek számára alkalmas. Apró, mozgó alkatrészeket tartalmaz.</p>
   </div>
 </section>
 </main>
