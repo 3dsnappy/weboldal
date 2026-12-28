@@ -7,22 +7,40 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3dsnappy.hu/"/>
   </url>
   <url>
+    <loc>https://3dsnappy.hu/en/</loc>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://3dsnappy.hu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dsnappy.hu/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dsnappy.hu/"/>
+  </url>
+  <url>
     <loc>https://3dsnappy.hu/kinalat.html</loc>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://3dsnappy.hu/kinalat.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dsnappy.hu/en/range.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dsnappy.hu/kinalat.html"/>
+  </url>
+  <url>
+    <loc>https://3dsnappy.hu/en/range.html</loc>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://3dsnappy.hu/kinalat.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dsnappy.hu/en/range.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dsnappy.hu/kinalat.html"/>
   </url>
   <url>
     <loc>https://3dsnappy.hu/kinalok.html</loc>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://3dsnappy.hu/kinalok.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dsnappy.hu/en/stands.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dsnappy.hu/kinalok.html"/>
+  </url>
+  <url>
+    <loc>https://3dsnappy.hu/en/stands.html</loc>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://3dsnappy.hu/kinalok.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3dsnappy.hu/en/stands.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dsnappy.hu/kinalok.html"/>
   </url>
   <url>
     <loc>https://3dsnappy.hu/adatvedelem.html</loc>
     <xhtml:link rel="alternate" hreflang="hu" href="https://3dsnappy.hu/adatvedelem.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3dsnappy.hu/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3dsnappy.hu/adatvedelem.html"/>
-  </url>
-  <url>
-    <loc>https://3dsnappy.hu/en/</loc>
-    <xhtml:link rel="alternate" hreflang="hu" href="https://3dsnappy.hu/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://3dsnappy.hu/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://3dsnappy.hu/"/>
   </url>
   <url>
     <loc>https://3dsnappy.hu/en/privacy.html</loc>
