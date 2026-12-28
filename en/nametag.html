@@ -28,27 +28,38 @@
 </header>
 
 <main>
-<section class="plain">
+<section class="plain nt-bevezeto">
   <div class="wrap nt-hero">
     <div>
       <span class="bar"></span>
       <h1>Custom name tag</h1>
       <p class="lead">Your place or company name on the keychain.</p>
-      <p>Visitors take home a keepsake from the place next to the figure: the key ring carries the name of the place where they bought it. The tag is a separate element on the key ring and can be taken off at any time.</p>
-      <p>You can also give it to guests, clients or event participants, with your company name on the keychain. A tag with your text cannot be bought anywhere else. For corporate gifts and events in larger quantities we have a separate price list.</p>
-      <a class="btn" href="./#kapcsolat">Request our B2B catalogue</a>
-      <p><a href="#osszeallit">Put together your tag text and colours</a></p>
+      <p>A small tag on the key ring with your text or logo. It is a separate piece next to the figure and can be taken off at any time.</p>
+      <ul>
+        <li>For shops, zoos and parks: a keepsake from the place where it was bought.</li>
+        <li>For companies and events: a gift carrying your company name.</li>
+        <li>A tag with your text cannot be bought anywhere else.</li>
+      </ul>
+      <a class="btn" href="#osszeallit">Build my tag</a>
     </div>
     <figure class="nt-foto">
       <div class="tile"><img src="../img/nevtabla/sundisznos-960.webp" width="960" height="960" alt="Example: hedgehog keychain with a brown name tag carrying two lines of cream-white text: A Te Vállalkozásod."></div>
       <figcaption class="note">Example</figcaption>
     </figure>
   </div>
+  <div class="wrap">
+    <ol class="lepesek">
+      <li>Put together your tag.</li>
+      <li>Request a quote.</li>
+      <li>We send a photo sample, and we produce only after your written approval.</li>
+    </ol>
+    <p class="note">From 100 pieces, with the same text.</p>
+  </div>
 </section>
 
 <section class="band" id="osszeallit">
   <div class="wrap">
-    <h2>Put together your tag text and colours</h2>
+    <h2>1. Put together your tag</h2>
     <div class="nt-grid">
       <div>
         <fieldset class="valaszto"><legend class="sr-only">Variant</legend>
@@ -62,10 +73,20 @@
           <div class="mezo"><label for="s2">Line 2</label><input id="s2" name="sor2" form="urlap-nt" type="text" maxlength="14" value="Business" autocomplete="off" aria-describedby="c2"><span class="szam" id="c2">8 / 14</span></div>
         </div>
         <div class="logo-mezok" id="logo" hidden>
-          <p>A tag with your own logo is always a custom quote: we check whether the logo can be made, and if so, with which limits. Please send the logo by email: <a href="mailto:info@3dsnappy.hu">info@3dsnappy.hu</a>. We ask for the logo preferably as a vector file, or as a high resolution PNG.</p>
+          <p>A tag with your own logo is a custom quote: we check whether it can be made, and with which limits. Please send the logo to <a href="mailto:info@3dsnappy.hu">info@3dsnappy.hu</a>, preferably as a vector file or a high resolution PNG.</p>
         </div>
 
-        <fieldset class="szinek" id="tszin"><legend>Tag colour</legend>
+        <fieldset class="parok" id="parok" hidden><legend>Choose a colour pair</legend>
+            <label><input type="radio" name="par" data-t="#4D3324" data-f="#FFFFFF"><span class="mini" style="background:#4D3324;color:#FFFFFF" aria-hidden="true">Aa</span><span>Chocolate and white</span></label>
+            <label><input type="radio" name="par" data-t="#FFFFFF" data-f="#042F56"><span class="mini" style="background:#FFFFFF;color:#042F56" aria-hidden="true">Aa</span><span>White and dark blue</span></label>
+            <label><input type="radio" name="par" data-t="#042F56" data-f="#FFFFFF"><span class="mini" style="background:#042F56;color:#FFFFFF" aria-hidden="true">Aa</span><span>Dark blue and white</span></label>
+            <label><input type="radio" name="par" data-t="#000000" data-f="#FFFFFF"><span class="mini" style="background:#000000;color:#FFFFFF" aria-hidden="true">Aa</span><span>Black and white</span></label>
+            <label><input type="radio" name="par" data-t="#68724D" data-f="#FFFFFF"><span class="mini" style="background:#68724D;color:#FFFFFF" aria-hidden="true">Aa</span><span>Dark green and white</span></label>
+            <label><input type="radio" name="par" data-t="#F7D959" data-f="#000000"><span class="mini" style="background:#F7D959;color:#000000" aria-hidden="true">Aa</span><span>Yellow and black</span></label>
+        </fieldset>
+        <details class="tobbszin">
+          <summary>I would like other colours</summary>
+          <fieldset class="szinek" id="tszin"><legend>Tag colour</legend>
           <label><input type="radio" name="tabla_szin" value="#FFFFFF" data-nev="Ivory White" form="urlap-nt"><span class="minta" style="background:#FFFFFF"></span><span>Ivory White</span></label>
           <label><input type="radio" name="tabla_szin" value="#CBC6B8" data-nev="Bone White" form="urlap-nt"><span class="minta" style="background:#CBC6B8"></span><span>Bone White</span></label>
           <label><input type="radio" name="tabla_szin" value="#E8DBB7" data-nev="Desert Tan" form="urlap-nt"><span class="minta" style="background:#E8DBB7"></span><span>Desert Tan</span></label>
@@ -92,7 +113,7 @@
           <label><input type="radio" name="tabla_szin" value="#757575" data-nev="Nardo Gray" form="urlap-nt"><span class="minta" style="background:#757575"></span><span>Nardo Gray</span></label>
           <label><input type="radio" name="tabla_szin" value="#000000" data-nev="Charcoal" form="urlap-nt"><span class="minta" style="background:#000000"></span><span>Charcoal</span></label>
         </fieldset>
-        <fieldset class="szinek" id="fszin"><legend>Text colour</legend>
+          <fieldset class="szinek" id="fszin"><legend>Text colour</legend>
           <label><input type="radio" name="felirat_szin" value="#FFFFFF" data-nev="Ivory White" form="urlap-nt" checked><span class="minta" style="background:#FFFFFF"></span><span>Ivory White</span></label>
           <label><input type="radio" name="felirat_szin" value="#CBC6B8" data-nev="Bone White" form="urlap-nt"><span class="minta" style="background:#CBC6B8"></span><span>Bone White</span></label>
           <label><input type="radio" name="felirat_szin" value="#E8DBB7" data-nev="Desert Tan" form="urlap-nt"><span class="minta" style="background:#E8DBB7"></span><span>Desert Tan</span></label>
@@ -119,48 +140,21 @@
           <label><input type="radio" name="felirat_szin" value="#757575" data-nev="Nardo Gray" form="urlap-nt"><span class="minta" style="background:#757575"></span><span>Nardo Gray</span></label>
           <label><input type="radio" name="felirat_szin" value="#000000" data-nev="Charcoal" form="urlap-nt"><span class="minta" style="background:#000000"></span><span>Charcoal</span></label>
         </fieldset>
+        </details>
         <p class="figyelmeztet" id="kontraszt" role="status" aria-live="polite"></p>
-        <p class="note">Colours on screen are illustrations, and the real colour may differ. Before production we send a photo sample, and we produce only after your written approval.</p>
+        <p class="note">Colours on screen may differ from the real colour. The size of the tag depends on the text. The size shown in the preview is a guide.</p>
       </div>
 
       <div>
         <div class="elonezet" role="group" aria-label="Live preview">
           <p class="cimke" id="pelda" style="margin:0">Example</p>
           <div class="tabla" id="tabla" style="background-color:#4D3324;color:#FFFFFF"><div class="logo-hely" id="logohely" hidden>LOGO HERE</div><span id="p1">Your</span><span id="p2">Business</span></div>
-          <small>The size of the tag depends on the text. The size shown in the preview is a guide.</small>
         </div>
       </div>
     </div>
-  </div>
-</section>
 
-<section class="plain">
-  <div class="wrap">
-    <h2>Why it is worth it</h2>
-    <div class="grid">
-      <div class="card"><h3>Sold only through you</h3><p>A tag with your text cannot be bought anywhere else.</p></div>
-      <div class="card z"><h3>A keepsake from the place</h3><p>Next to the figure, visitors take home a keepsake from the place where they bought it.</p></div>
-      <div class="card n"><h3>The name travels on</h3><p>On a backpack or a bunch of keys, the keychain carries the name of the place further.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap">
-    <h2>Two variants</h2>
-    <div class="grid">
-      <div class="card"><h3>Basic</h3><p>Two lines of text, up to 14 characters per line. The tag colour and the text colour are chosen separately, and the tag uses up to three colours. Try it in the preview.</p></div>
-      <div class="card z"><h3>Own logo</h3><p>Always made on the basis of a custom quote: we check whether it can be made, and with which limits. Please send the logo by email: <a href="mailto:info@3dsnappy.hu">info@3dsnappy.hu</a>, preferably as a vector file, or as a high resolution PNG.</p></div>
-    </div>
-    <p style="margin-top:24px">Before production we send a photo sample, and we produce only after your written approval.</p>
-    <p>We take name tag orders from 100 pieces, with the same text. Prices and terms are in our B2B catalogue.</p>
-  </div>
-</section>
-
-<section class="plain" id="ajanlat">
-  <div class="wrap">
-    <h2 id="ajanlat-cim">Request a quote</h2>
-    <div class="contact">
+    <div id="ajanlat" class="nt-ajanlat">
+      <h2 id="ajanlat-cim">2. Request a quote</h2>
       <form class="card urlap" id="urlap-nt" action="https://script.google.com/macros/s/AKfycbytOrZPhBK31rKaOI3mgWuKgAhxM6rwbgxCqx-vtRRzdpM5Z-3PJanS-b74uaOw1sM8RQ/exec" method="POST" aria-labelledby="ajanlat-cim" novalidate
         data-msg-fix="Please correct the marked fields."
         data-msg-sending="Sending..."
@@ -179,7 +173,7 @@
         data-msg-qtymin="Please enter at least 100 pieces."
         data-sample1="Your" data-sample2="Business">
         <input type="hidden" name="tajekoztato" value="2026-12-28.1">
-        <p>Write the text for the tag, or send us the logo, and we will send you a quote. The details of the tag you put together are added to the message automatically. Fields marked * are required.</p>
+        <p>The details of the tag you put together are added to your request automatically. Fields marked * are required.</p>
         <input type="hidden" name="urlap" value="nevtabla">
         <input type="hidden" name="uzenet" id="uzenet" value="">
         <div class="mezo">
@@ -201,10 +195,9 @@
           <input id="db" name="darab" type="number" inputmode="numeric" min="100" max="999999" step="1" required aria-describedby="db-hiba">
           <span class="hiba" id="db-hiba">Please enter at least 100 pieces.</span>
         </div>
-        <div class="mezo">
-          <label for="osszegzes">Your tag</label>
-          <textarea id="osszegzes" rows="5" readonly></textarea>
-        </div>
+        <details class="osszegzo"><summary>Your tag (summary)</summary>
+          <textarea id="osszegzes" rows="6" readonly aria-label="Your tag"></textarea>
+        </details>
         <div class="mezo rejtett" aria-hidden="true">
           <label for="weboldal">Website</label>
           <input id="weboldal" name="weboldal" type="text" tabindex="-1" autocomplete="off">
@@ -217,9 +210,10 @@
         <button class="btn" type="submit">Request a quote</button>
         <p class="allapot" role="status" aria-live="polite"></p>
       </form>
-      <div class="card"><h3>E-mail</h3><p>If you prefer to write: <a href="mailto:info@3dsnappy.hu">info@3dsnappy.hu</a></p></div>
+      <p>Prices and terms are in our B2B catalogue. <a href="./#kapcsolat">Request our B2B catalogue</a></p>
+      <p>If you prefer to write: <a href="mailto:info@3dsnappy.hu">info@3dsnappy.hu</a></p>
+      <p class="note" style="margin-top:20px">Warning: Not suitable for children under three years. Contains small, moving parts.</p>
     </div>
-    <p class="note" style="margin-top:20px">Warning: Not suitable for children under three years. Contains small, moving parts.</p>
   </div>
 </section>
 </main>
