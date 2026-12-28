@@ -36,6 +36,17 @@
     return lines.join('\n');
   }
 
+  // A long line is scaled down until it fits on the plate; short lines keep the large CSS size.
+  function fit() {
+    ['p1', 'p2'].forEach(function (id) {
+      var el = $(id);
+      el.style.fontSize = '';
+      if (el.hidden || el.scrollWidth <= el.clientWidth) return;
+      el.style.fontSize = (parseFloat(getComputedStyle(el).fontSize) * el.clientWidth / el.scrollWidth * 0.98) + 'px';
+    });
+  }
+  window.addEventListener('resize', fit);
+
   function update() {
     var logo = variant() === 'logo';
     var t = chosen('tabla_szin'), f = chosen('felirat_szin');
@@ -44,6 +55,7 @@
     var l1 = logo ? '' : $('s1').value, l2 = logo ? '' : $('s2').value;
     $('p1').textContent = l1; $('p2').textContent = l2;
     $('p1').hidden = !l1; $('p2').hidden = !l2;
+    fit();
     $('c1').textContent = $('s1').value.length + ' / 14';
     $('c2').textContent = $('s2').value.length + ' / 14';
     $('pelda').hidden = logo || $('s1').value !== form.getAttribute('data-sample1') || $('s2').value !== form.getAttribute('data-sample2');
@@ -53,9 +65,24 @@
       tb.style.backgroundColor = t.value; tb.style.color = f.value;
       if (ratio(t.value, f.value) < 3) note = msg('lowcontrast');
     }
+    document.querySelectorAll('input[name="par"]').forEach(function (p) {
+      p.checked = !!t && !!f && p.getAttribute('data-t') === t.value && p.getAttribute('data-f') === f.value;
+    });
     $('kontraszt').textContent = note;
     $('osszegzes').value = summary();
   }
+
+  // Ready-made colour pairs only set the two underlying colour radios; they are not form fields themselves.
+  var pairs = document.querySelectorAll('input[name="par"]');
+  if (pairs.length) $('parok').hidden = false;
+  function pick(name, value) { document.querySelector('input[name="' + name + '"][value="' + value + '"]').checked = true; }
+  pairs.forEach(function (p) {
+    p.addEventListener('change', function () {
+      pick('tabla_szin', p.getAttribute('data-t'));
+      pick('felirat_szin', p.getAttribute('data-f'));
+      update();
+    });
+  });
 
   // Enter in the composer must not submit the form half-filled.
   ['s1', 's2'].forEach(function (id) {
