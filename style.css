@@ -243,3 +243,13 @@ section.eletkep-sav { padding: 8px 0 40px; }
 .kiknek-sor { display: grid; gap: 28px; align-items: center; grid-template-columns: minmax(0, 1fr); margin-bottom: 8px; }
 @media (min-width: 860px) { .kiknek-sor { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; } }
 @media (max-width: 600px) { .ai-jel { left: 10px; bottom: 10px; } .logo-jel { left: 10px; top: 10px; } }
+
+/* Display stands page: one section per stand, spec list plus all its photos */
+.kinalo-fej { display: grid; gap: 8px 32px; align-items: start; grid-template-columns: minmax(0, 1fr); margin-bottom: 4px; }
+@media (min-width: 860px) { .kinalo-fej { grid-template-columns: minmax(0, 1fr) auto; } }
+.kinalo-fej h2 { margin: 0; }
+.adatok { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; font-size: 1rem; }
+.adatok dt { font-weight: 600; }
+.adatok dd { margin: 0; }
+.kinalo-galeria { grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }
+@media (min-width: 600px) { .kinalo-galeria li:first-child { grid-column: span 2; grid-row: span 2; } }
