@@ -73,7 +73,23 @@
           <div class="mezo"><label for="s2">Line 2</label><input id="s2" name="sor2" form="urlap-nt" type="text" maxlength="14" value="Business" autocomplete="off" aria-describedby="c2"><span class="szam" id="c2">8 / 14</span></div>
         </div>
         <div class="logo-mezok" id="logo" hidden>
-          <p>A tag with your own logo is a custom quote: we check whether it can be made, and with which limits. Please send the logo to <a href="mailto:info@3dsnappy.hu">info@3dsnappy.hu</a>, preferably as a vector file or a high resolution PNG.</p>
+          <p>A tag with your own logo is a custom quote: we check whether it can be made, and with which limits.</p>
+          <figure class="biletta-pelda">
+            <div class="biletta-par" role="img" aria-label="Example: round tag with the 3D SNAPPY icon, in a dark and a light colour">
+              <span class="biletta"><img src="../img/nevtabla/biletta-ikon.webp" alt="" width="320" height="320"></span>
+              <span class="biletta vilagos"><img src="../img/nevtabla/biletta-ikon.webp" alt="" width="320" height="320"></span>
+            </div>
+            <figcaption>This is only an example: we adapt the final shape to your logo!</figcaption>
+          </figure>
+          <div class="mezo logo-feltolt">
+            <label for="logofajl">Upload your logo (optional)</label>
+            <input id="logofajl" type="file" form="urlap-nt" accept=".png,.jpg,.jpeg,.svg,.pdf,image/png,image/jpeg,image/svg+xml,application/pdf" aria-describedby="logofajl-segit logofajl-hiba">
+            <span class="hiba" id="logofajl-hiba">Please choose a PNG, JPG, SVG or PDF file of up to 5 MB.</span>
+            <span class="note" id="logofajl-segit">PNG, JPG, SVG or PDF, up to 5 MB. The file reaches us together with your request, as an e-mail attachment.</span>
+            <span class="note">Upload only a logo you are entitled to use. The file should not contain personal data that the name tag does not need (for example another person's name or photo).</span>
+            <button type="button" class="logo-torol" id="logotorol" hidden>Remove file</button>
+          </div>
+          <p class="note">You can also send the logo by e-mail to <a href="mailto:info@3dsnappy.hu">info@3dsnappy.hu</a>, preferably as a vector file or a high resolution PNG.</p>
         </div>
 
         <fieldset class="parok" id="parok" hidden><legend>Choose a colour pair</legend>
@@ -148,7 +164,7 @@
       <div>
         <div class="elonezet" role="group" aria-label="Live preview">
           <p class="cimke" id="pelda" style="margin:0">Example</p>
-          <div class="tabla" id="tabla" style="background-color:#4D3324;color:#FFFFFF"><div class="logo-hely" id="logohely" hidden>LOGO HERE</div><span id="p1">Your</span><span id="p2">Business</span></div>
+          <div class="tabla" id="tabla" style="background-color:#4D3324;color:#FFFFFF"><div class="logo-hely" id="logohely" hidden><span id="logojel">LOGO HERE</span></div><span id="p1">Your</span><span id="p2">Business</span></div>
         </div>
       </div>
     </div>
@@ -171,8 +187,9 @@
         data-msg-lowcontrast="This colour pair may be hard to read. A pair with more contrast is worth choosing."
         data-msg-emptytext="Please enter the text for the tag."
         data-msg-qtymin="Please enter at least 100 pieces."
+        data-msg-nologo="We have received your request, but the logo did not arrive. Please send it to info@3dsnappy.hu."
         data-sample1="Your" data-sample2="Business">
-        <input type="hidden" name="tajekoztato" value="2026-12-28.1">
+        <input type="hidden" name="tajekoztato" value="2027-01-01.1">
         <p>The details of the tag you put together are added to your request automatically. Fields marked * are required.</p>
         <input type="hidden" name="urlap" value="nevtabla">
         <input type="hidden" name="uzenet" id="uzenet" value="">
