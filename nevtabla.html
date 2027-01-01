@@ -73,7 +73,23 @@
           <div class="mezo"><label for="s2">2. sor</label><input id="s2" name="sor2" form="urlap-nt" type="text" maxlength="14" value="Vállalkozásod" autocomplete="off" aria-describedby="c2"><span class="szam" id="c2">13 / 14</span></div>
         </div>
         <div class="logo-mezok" id="logo" hidden>
-          <p>Saját logóra egyedi ajánlatot adunk: megnézzük, megvalósítható-e, és milyen korlátokkal. A logót küldje az <a href="mailto:info@3dsnappy.hu">info@3dsnappy.hu</a> címre, lehetőleg vektoros formátumban vagy nagy felbontású PNG-ként.</p>
+          <p>Saját logóra egyedi ajánlatot adunk: megnézzük, megvalósítható-e, és milyen korlátokkal.</p>
+          <figure class="biletta-pelda">
+            <div class="biletta-par" role="img" aria-label="Példa: kör alakú biléta a 3D SNAPPY ikonjával, sötét és világos színben">
+              <span class="biletta"><img src="img/nevtabla/biletta-ikon.webp" alt="" width="320" height="320"></span>
+              <span class="biletta vilagos"><img src="img/nevtabla/biletta-ikon.webp" alt="" width="320" height="320"></span>
+            </div>
+            <figcaption>Ez csak példa, a végleges formát az Ön logójához igazítjuk!</figcaption>
+          </figure>
+          <div class="mezo logo-feltolt">
+            <label for="logofajl">Logó feltöltése (nem kötelező)</label>
+            <input id="logofajl" type="file" form="urlap-nt" accept=".png,.jpg,.jpeg,.svg,.pdf,image/png,image/jpeg,image/svg+xml,application/pdf" aria-describedby="logofajl-segit logofajl-hiba">
+            <span class="hiba" id="logofajl-hiba">PNG, JPG, SVG vagy PDF fájlt válasszon, legfeljebb 5 MB méretben.</span>
+            <span class="note" id="logofajl-segit">PNG, JPG, SVG vagy PDF, legfeljebb 5 MB. A fájl az ajánlatkéréssel együtt, e-mail mellékletként érkezik meg hozzánk.</span>
+            <span class="note">Csak olyan logót töltsön fel, amelynek a használatára jogosult. A fájlban ne legyen a névtáblához nem szükséges személyes adat (például más személy neve vagy fényképe).</span>
+            <button type="button" class="logo-torol" id="logotorol" hidden>Fájl eltávolítása</button>
+          </div>
+          <p class="note">A logót levélben is elküldheti az <a href="mailto:info@3dsnappy.hu">info@3dsnappy.hu</a> címre, lehetőleg vektoros formátumban vagy nagy felbontású PNG-ként.</p>
         </div>
 
         <fieldset class="parok" id="parok" hidden><legend>Válasszon színpárt</legend>
@@ -148,7 +164,7 @@
       <div>
         <div class="elonezet" role="group" aria-label="Élő előnézet">
           <p class="cimke" id="pelda" style="margin:0">Példa</p>
-          <div class="tabla" id="tabla" style="background-color:#4D3324;color:#FFFFFF"><div class="logo-hely" id="logohely" hidden>LOGÓ HELYE</div><span id="p1">A Te</span><span id="p2">Vállalkozásod</span></div>
+          <div class="tabla" id="tabla" style="background-color:#4D3324;color:#FFFFFF"><div class="logo-hely" id="logohely" hidden><span id="logojel">LOGÓ HELYE</span></div><span id="p1">A Te</span><span id="p2">Vállalkozásod</span></div>
         </div>
       </div>
     </div>
@@ -171,8 +187,9 @@
         data-msg-lowcontrast="Ennél a színpárnál a felirat rosszul olvasható lehet. Nagyobb kontrasztú színpárt érdemes választani."
         data-msg-emptytext="Kérjük, adja meg a tábla szövegét."
         data-msg-qtymin="Kérjük, legalább 100 darabot adjon meg."
+        data-msg-nologo="Az ajánlatkérést megkaptuk, de a logó nem érkezett meg. Kérjük, küldje el az info@3dsnappy.hu címre."
         data-sample1="A Te" data-sample2="Vállalkozásod">
-        <input type="hidden" name="tajekoztato" value="2026-12-28.1">
+        <input type="hidden" name="tajekoztato" value="2027-01-01.1">
         <p>Az összeállított tábla adatai automatikusan bekerülnek az ajánlatkérésbe. A *-gal jelölt mezők kötelezők.</p>
         <input type="hidden" name="urlap" value="nevtabla">
         <input type="hidden" name="uzenet" id="uzenet" value="">
