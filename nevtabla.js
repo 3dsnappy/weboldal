@@ -9,6 +9,59 @@
   var button = form.querySelector('button[type="submit"]');
   var required = form.querySelectorAll('input[required]');
   function msg(key, fallback) { return form.getAttribute('data-msg-' + key) || fallback || ''; }
+  // Optional logo file (logo variant only): PNG, JPG, SVG or PDF, at most 5 MB. The server checks the content again.
+  var fileInput = $('logofajl'), removeButton = $('logotorol');
+  var LOGO_MAX = 5 * 1024 * 1024;
+  var placeholder = $('logojel').textContent;
+  var shown = null, shownUrl = '';
+  function picked() { return fileInput.files[0] || null; }
+  function acceptable(file) { return /\.(png|jpe?g|svg|pdf)$/i.test(file.name) && file.size > 0 && file.size <= LOGO_MAX; }
+
+  // Preview on the plate: images are drawn, a PDF is shown by name. The file stays in the browser until sending.
+  function showLogo() {
+    var file = picked();
+    if (file === shown) return;
+    shown = file;
+    if (shownUrl) URL.revokeObjectURL(shownUrl);
+    shownUrl = '';
+    var label = $('logojel');
+    var good = !!file && acceptable(file);
+    var image = good && !/\.pdf$/i.test(file.name);
+    removeButton.hidden = !file;
+    fileInput.classList.toggle('hibas', !!file && !good);
+    if (file && !good) fileInput.setAttribute('aria-invalid', 'true'); else fileInput.removeAttribute('aria-invalid');
+    preview.remove();
+    preview.removeAttribute('src');
+    label.hidden = image;
+    label.textContent = good && !image ? 'PDF: ' + file.name : placeholder;
+    if (image) {
+      shownUrl = URL.createObjectURL(file);
+      preview.src = shownUrl;
+      $('logohely').appendChild(preview);
+    }
+    $('logohely').classList.toggle('kesz', image);
+  }
+  // The preview image exists in the page only while there is a picture to show.
+  var preview = document.createElement('img');
+  preview.id = 'logokep';
+  preview.alt = '';
+  // A file the browser cannot draw (damaged, or not really an image) falls back to the placeholder.
+  preview.addEventListener('error', function () {
+    if (!preview.getAttribute('src')) return;
+    preview.remove(); $('logojel').hidden = false; $('logohely').classList.remove('kesz');
+  });
+  fileInput.addEventListener('change', showLogo);
+  removeButton.addEventListener('click', function () { fileInput.value = ''; showLogo(); fileInput.focus(); });
+
+  function readLogo(file) {
+    return new Promise(function (resolve, reject) {
+      var reader = new FileReader();
+      reader.onload = function () { resolve(String(reader.result).replace(/^[^,]*,/, '')); };
+      reader.onerror = function () { reject(reader.error); };
+      reader.readAsDataURL(file);
+    });
+  }
+
   function chosen(name) { return document.querySelector('input[name="' + name + '"]:checked'); }
   function variant() { var r = document.querySelector('input[name="valtozat"]:checked'); return r ? r.value : 'alap'; }
 
@@ -70,6 +123,7 @@
     });
     $('kontraszt').textContent = note;
     $('osszegzes').value = summary();
+    showLogo();
   }
 
   // Ready-made colour pairs only set the two underlying colour radios; they are not form fields themselves.
@@ -120,6 +174,8 @@
       $('kontraszt').textContent = msg('emptytext');
       firstBad = $('s1');
     }
+    var logoFile = variant() === 'logo' ? picked() : null;
+    if (logoFile && !acceptable(logoFile) && !firstBad) firstBad = fileInput;
     if (firstBad) {
       status.textContent = msg('fix');
       status.className = 'allapot hiba-uzenet';
@@ -132,14 +188,20 @@
     button.disabled = true;
     status.textContent = msg('sending');
     status.className = 'allapot';
-    fetch(form.action, { method: 'POST', body: data })
+    (logoFile ? readLogo(logoFile) : Promise.resolve(''))
+      .then(function (b64) {
+        if (logoFile) { data.set('logo_nev', logoFile.name); data.set('logo_adat', b64); }
+        return fetch(form.action, { method: 'POST', body: data });
+      })
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (res) {
         if (!res.ok) throw new Error(res.message || 'error');
         form.reset();
         required.forEach(function (el) { delete el.dataset.touched; el.classList.remove('hibas'); el.removeAttribute('aria-invalid'); });
-        status.textContent = msg('ok');
-        status.className = 'allapot siker';
+        // The server confirms the attachment; without that the visitor is asked to send the logo by e-mail.
+        var lost = logoFile && !res.logo;
+        status.textContent = msg(lost ? 'nologo' : 'ok');
+        status.className = lost ? 'allapot hiba-uzenet' : 'allapot siker';
       })
       .catch(function () {
         status.textContent = msg('fail');
